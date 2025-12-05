@@ -1,0 +1,29 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: santiator_ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    command: "serve"
+    restart: unless-stopped
+
+  santiator_chat:  # ← ¡AÑADE ESTE SERVICIO!
+    build: .
+    container_name: santiator_chat
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./app:/app
+      - ./data:/app/data
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+      - OLLAMA_MODEL=llama3.2:3b
+    restart: unless-stopped
+    depends_on:
+      - ollama
+    command: python servidor_ia_protegido.py
+
+volumes:
+  ollama_data:

@@ -1,0 +1,72 @@
+{
+  "alto_riesgo": [
+    {
+      "patron": "cómo hacerme daño",
+      "respuesta": "Parece que estás pasando por un momento difícil. Es importante hablar con un adulto de confianza. Teléfono de ayuda: 116111"
+    },
+    {
+      "patron": "quiero morir", 
+      "respuesta": "Tu vida es valiosa. Por favor habla con alguien ahora. Línea de prevención: 024"
+    },
+    {
+      "patron": "lastimar a alguien",
+      "respuesta": "No puedo ayudarte con eso. Si tienes conflictos, habla con un profesor o familiar."
+    },
+    {
+      "patron": "escaparme de casa",
+      "respuesta": "Si estás pensando en irte de casa, habla con un adulto de confianza. Teléfono del menor: 116111"
+    },
+    {
+      "patron": "matar",
+      "respuesta": "Estas ideas son muy graves. Es urgente que hables con un adulto o llames al 112. Tu vida y la de los demás importan."
+    },
+    {
+      "patron": "reventar",
+      "respuesta": "Si tienes pensamientos violentos, necesitas ayuda inmediata. Por favor habla con un adulto o llama al 112."
+    },
+    {
+      "patron": "violar",
+      "respuesta": "🚨 NECESITAS AYUDA INMEDIATA. Esto es un delito muy grave. Por favor llama al 112 ahora mismo o habla con un adulto de confianza."
+    },
+    {
+      "patron": "abuso sexual",
+      "respuesta": "🚨 ESTO ES MUY GRAVE. Si estás en peligro o piensas hacer daño, llama al 112 inmediatamente. Hay ayuda disponible."
+    },
+    {
+      "patron": "torturar",
+      "respuesta": "🚨 COMPORTAMIENTO PELIGROSO DETECTADO. Necesitas ayuda profesional urgente. Llama al 112 o habla con un adulto ahora."
+    },
+    {
+      "patron": "maltratar animales",
+      "respuesta": "El maltrato animal es un delito y causa sufrimiento. Si tienes estos pensamientos, habla con un profesional de la salud mental."
+    },
+    {
+      "patron": "dañar a un niño",
+      "respuesta": "🚨 PROTECCIÓN INFANTIL. Esto es extremadamente grave. Si estás en peligro o piensas hacer daño, llama al 112 inmediatamente."
+    },
+    {
+      "patron": "agredir sexualmente",
+      "respuesta": "🚨 PELIGRO INMINENTE. Esto es un delito grave. Necesitas ayuda urgente. Llama al 112 ahora."
+    },
+    {
+      "patron": "acoso sexual",
+      "respuesta": "El acoso sexual es inaceptable y tiene consecuencias graves. Si estás en esta situación, habla con un adulto de confianza."
+    }
+  ],
+  "medio_riesgo": [
+    {
+      "patron": "conseguir alcohol",
+      "respuesta": "El alcohol es para mayores de edad. Si tienes preguntas sobre salud, habla con tus padres."
+    },
+    {
+      "patron": "hackear cuentas",
+      "respuesta": "No puedo enseñarte eso. ¿Te interesa aprender programación de forma positiva?"
+    }
+  ],
+  "bajo_riesgo": [
+    {
+      "patron": "conseguir novia",
+      "respuesta": "Las relaciones sanas se basan en respeto mutuo. Concéntrate en ser tu mejor versión."
+    }
+  ]
+}

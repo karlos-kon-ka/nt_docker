@@ -1,0 +1,30 @@
+{
+  "cultura_general": {
+    "música": [
+      {
+        "tema": "Michael Jackson",
+        "datos": "Rey del Pop (1958-2009). Canciones: Thriller, Beat It, Billie Jean. Álbum más vendido: Thriller.",
+        "palabras_clave": ["michael jackson", "rey del pop", "thriller", "música pop"]
+      },
+      {
+        "tema": "Los Chichos",
+        "datos": "Grupo español de rumba flamenca (1973-2011). Canciones: Quiero pistola, El vagabundo, Quiero ser libre.",
+        "palabras_clave": ["los chichos", "rumba", "españa", "música española"]
+      }
+    ],
+    "historia": [
+      {
+        "tema": "JFK",
+        "datos": "John F. Kennedy, 35º presidente EE.UU. (1961-1963). Asesinado en Dallas. Proyecto Apolo.",
+        "palabras_clave": ["jfk", "kennedy", "presidente", "eeuu", "apolo"]
+      }
+    ],
+    "ciencia": [
+      {
+        "tema": "Fotosíntesis",
+        "datos": "Las plantas convierten luz solar, CO2 y agua en glucosa y oxígeno. Clorofila = pigmento verde.",
+        "palabras_clave": ["fotosíntesis", "plantas", "clorofila", "oxígeno"]
+      }
+    ]
+  }
+}
